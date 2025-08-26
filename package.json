@@ -1,0 +1,17 @@
+{
+  "name": "tsof-01-back",
+  "version": "1.0.0",
+  "description": "Repositório da aula inicial de Testes de Software - Backend",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Javascript",
+    "NodeJS",
+    "Testes",
+    "Jest"
+  ],
+  "author": "Júlia Guarnieri",
+  "license": "MIT"
+}     
